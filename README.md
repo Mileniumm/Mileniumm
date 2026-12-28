@@ -20,11 +20,11 @@ I am a **Frontend Developer and UX/UI Designer** from Argentina. I design the sc
 
 ---
 
-### Featured Project: [ISCGB](https://github.com/AnahidBG/ISCGB_Frontend)
+### Featured Project: [ISCGB](https://github.com/Mileniumm/iscgb-caso-de-estudio)
 **Document management and academic self-service system for a higher education institute in Córdoba.** Built by a team. My role: UX/UI design of every screen in Figma, and frontend development.
-- **The Stack:** Angular 21 (standalone, zoneless, signals), TypeScript, Tailwind CSS v4, Vitest. The [API](https://github.com/AnahidBG/ISCGB_Backend), built by my teammates, uses .NET 10 and SQL Server.
+- **The Stack:** Angular 21 (standalone, zoneless, signals), TypeScript, Tailwind CSS v4, Vitest. The API, built by my teammates, uses .NET 10 and SQL Server.
 - **The Solution:** Replaces paper files. Students and teachers upload their documents as PDFs, the administration reviews them, and the system shows what is missing. Four roles (director, secretary, teacher, student), each with its own screens.
-- **Extras:** Each domain has an abstract service with an HTTP version and, for several of them, a mock one, so screens can be built before the endpoint exists. Shared component library, dark mode, and 1,100+ tests.
+- **Extras:** Each domain has an abstract service with an HTTP version and, for several of them, a mock one, so screens can be built before the endpoint exists. Shared component library, dark mode, and 1,100+ tests. See the [case study with screenshots](https://github.com/Mileniumm/iscgb-caso-de-estudio) or the [team repository](https://github.com/AnahidBG/ISCGB_Frontend).
 
 ### Featured Project: [In Fox Gym](https://github.com/Mileniumm/infoxgym-front)
 **Website for a gym, with a public page and an admin panel for class schedules.** In development.
